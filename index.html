@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quick View Calendar Support</title>
+<style>
+:root{color-scheme:light dark;--bg:#fff;--fg:#1d1d1f;--mut:#5f6368;--line:#d9dce1;--link:#0060c7;--todo:#fff1c2}
+@media(prefers-color-scheme:dark){:root{--bg:#1c1c1e;--fg:#f2f2f4;--mut:#a5a8ae;--line:#3a3a3d;--link:#6cb2ff;--todo:#5a4708}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 -apple-system,system-ui,"Segoe UI",sans-serif}
+header,main,footer{max-width:720px;margin:0 auto;padding:0 20px}header{padding-top:24px;padding-bottom:16px;display:flex;flex-wrap:wrap;gap:8px 20px;border-bottom:1px solid var(--line)}
+header strong{margin-right:auto}a{color:var(--link);overflow-wrap:anywhere}h1{font-size:32px;line-height:1.2;margin:40px 0 12px}h2{font-size:22px;margin:36px 0 8px}h3{font-size:17px;margin:24px 0 4px}
+p{margin:0 0 14px}ul{padding-left:22px}li{margin:6px 0}mark{background:var(--todo);color:inherit;padding:0 4px;border-radius:3px}footer{margin-top:48px;padding-top:16px;padding-bottom:40px;border-top:1px solid var(--line);color:var(--mut);font-size:14px}
+</style>
+</head>
+<body>
+<header><strong>Quick View Calendar</strong><a href="index.html">Support</a><a href="privacy.html">Privacy</a></header>
+<main>
+<h1>Quick View Calendar Support</h1>
+<p>Quick View Calendar is a month view for your Mac's menu bar. It needs macOS 13 or later.</p>
+<h2>Getting started</h2>
+<ul><li><strong>Open the calendar:</strong> click the calendar icon in the menu bar. The app has no Dock icon or main window.</li><li><strong>Change month:</strong> use the arrows, or scroll or swipe over the calendar. Option-click an arrow to jump a year.</li><li><strong>Pick a month or year:</strong> click the month title.</li><li><strong>Return to today:</strong> click the date at the top, or click Today.</li><li><strong>Add an event:</strong> click a date, fill in the details and click Add Event.</li><li><strong>Open a date in Apple Calendar:</strong> double-click it.</li><li><strong>Launch at login or quit:</strong> right-click the menu bar icon.</li></ul>
+<h2>Permissions</h2>
+<p>You can browse the calendar without granting any permissions. macOS asks for these the first time they are needed:</p>
+<ul><li><strong>Calendars:</strong> needed to list your calendars and save events. On macOS 14 or later, choose full access. Access to only add events is not enough, because the app lets you choose a calendar.</li><li><strong>Automation (Calendar):</strong> needed to show the date you double-clicked in Apple Calendar.</li></ul>
+<p>To change a permission, open System Settings &gt; Privacy &amp; Security, then choose Calendars or Automation.</p>
+<h2>Common problems</h2>
+<h3>I can't find the app after opening it</h3>
+<p>Look for the calendar icon in the menu bar. If the menu bar is full, macOS may hide some icons. Quit another menu bar app to make room.</p>
+<h3>It says "Calendar access is off"</h3>
+<p>Turn on full access for Quick View Calendar in System Settings &gt; Privacy &amp; Security &gt; Calendars, then click a date again.</p>
+<h3>Double-clicking opens Calendar on the wrong date</h3>
+<p>If Automation access is off, the app can only open Calendar, not show the date. Turn on Calendar under Quick View Calendar in System Settings &gt; Privacy &amp; Security &gt; Automation.</p>
+<h3>A calendar is missing from the list</h3>
+<p>Only calendars you can add events to are listed. Check that the calendar appears in Apple Calendar and that you can add events to it there.</p>
+<h3>No location suggestions appear</h3>
+<p>Suggestions come from Apple Maps and need an internet connection. You can still type any location and save the event.</p>
+<h3>I want to change or delete an event</h3>
+<p>Open it in Apple Calendar. Quick View Calendar adds events but does not edit or delete them.</p>
+<h2>Contact</h2>
+<p>Ask a question or report a problem on GitHub: <a href="https://github.com/nktrox/quickview-calendar-support/issues">Quick View Calendar issues</a></p>
+<p>Issues are public, so leave out personal details. You need a free GitHub account to post.</p>
+</main>
+<footer>© 2026 Ankit Shrivastava</footer>
+</body>
+</html>
